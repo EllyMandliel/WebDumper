@@ -5,7 +5,8 @@
     "target": "es6",
     "checkJs": true,
     "outDir": "dist",
-    "lib": ["ES2021"]
+    "rootDir": "src",
+    "lib": ["ES2021","DOM"]
   },
   "exclude": ["node_modules"],
   "include": ["src/**/*.ts"]

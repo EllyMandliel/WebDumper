@@ -22,7 +22,7 @@ export default class RequestGateway {
     private scheduled = 0;
 
     private scheduler = new Bottleneck({
-        maxConcurrent: parseInt(process.env.MAX_CONCURRENT_REQUESTS) || 300,
+        maxConcurrent: parseInt(process.env.MAX_CONCURRENT_REQUESTS ?? "300"),
     });
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
